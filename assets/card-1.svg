@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Abstract ocean gradient artwork">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="70%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <rect width="800" height="600" fill="url(#glow1)"/>
+  <circle cx="560" cy="190" r="120" fill="#ffffff" fill-opacity="0.14"/>
+  <path d="M0 440 Q 200 360 400 430 T 800 400 L 800 600 L 0 600 Z" fill="#020617" fill-opacity="0.28"/>
+  <path d="M0 490 Q 240 420 480 490 T 800 470 L 800 600 L 0 600 Z" fill="#020617" fill-opacity="0.35"/>
+</svg>
