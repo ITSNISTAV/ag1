@@ -79,9 +79,9 @@ body {
 
 .card-media {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: #e5e5ea;
+  background: #ffffff;
 }
 
 .card-media img {
