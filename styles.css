@@ -138,6 +138,7 @@ body {
 }
 
 .disclaimer {
+  display: none;
   margin-top: 28px;
   padding: 16px 20px;
   border-radius: 14px;
@@ -153,7 +154,7 @@ body {
   font-weight: 700;
 }
 
-/* iOS mobile layout */
+/* Mobile phone layout */
 @media (max-width: 767px) {
   body {
     justify-content: flex-start;
@@ -169,6 +170,7 @@ body {
   }
 
   .disclaimer {
+    display: block;
     margin-top: 22px;
     font-size: 0.9rem;
   }
